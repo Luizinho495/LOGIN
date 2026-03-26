@@ -1,0 +1,19 @@
+
+
+
+.login-container {
+  max-width: 1000px;
+  width: 100%;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #5f2c82;
+}
